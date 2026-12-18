@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 350" width="540" height="350" role="img" aria-label="Brasa Code: El editor que ejecuta tu código con un botón">
+<defs><linearGradient id="tl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B1D17"/><stop offset="1" stop-color="#110B09"/></linearGradient>
+<linearGradient id="ig" x1=".2" y1="0" x2=".9" y2="1"><stop offset="0" stop-color="#4F8DFB"/><stop offset=".5" stop-color="#3A5FE8"/><stop offset="1" stop-color="#5A46DB"/></linearGradient></defs>
+<style>.c{animation:k 1.2s steps(1) infinite}@keyframes k{0%,50%{opacity:1}51%,100%{opacity:0}}@media (prefers-reduced-motion:reduce){.c{animation:none}}</style>
+<rect x="1.5" y="1.5" width="537" height="347" rx="26" fill="#FFFAF5" stroke="#F0D9C6" stroke-width="3"/>
+<g transform="translate(40,40) scale(0.483333)"><rect width="240" height="240" rx="58" fill="url(#tl)"/><g shape-rendering="crispEdges"><rect x="126" y="35" width="11" height="11" fill="#FFC75A"/>
+<rect x="115" y="46" width="22" height="11" fill="#FFC75A"/>
+<rect x="115" y="57" width="33" height="11" fill="#FFC75A"/>
+<rect x="104" y="68" width="44" height="11" fill="#FFC75A"/>
+<rect x="181" y="68" width="11" height="11" fill="#FFC75A"/>
+<rect x="93" y="79" width="55" height="11" fill="#FF9A3C"/>
+<rect x="170" y="79" width="22" height="11" fill="#FF9A3C"/>
+<rect x="82" y="90" width="110" height="11" fill="#FF9A3C"/>
+<rect x="71" y="101" width="121" height="11" fill="#FF9A3C"/>
+<rect x="60" y="112" width="132" height="11" fill="#FF9A3C"/>
+<rect x="49" y="123" width="143" height="11" fill="#FF7A2F"/>
+<rect x="49" y="134" width="33" height="11" fill="#FF7A2F"/>
+<rect x="82" y="134" width="11" height="11" fill="#FFF6E8"/>
+<rect x="93" y="134" width="11" height="11" fill="#1A100C"/>
+<rect x="104" y="134" width="33" height="11" fill="#FF7A2F"/>
+<rect x="137" y="134" width="11" height="11" fill="#FFF6E8"/>
+<rect x="148" y="134" width="11" height="11" fill="#1A100C"/>
+<rect x="159" y="134" width="33" height="11" fill="#FF7A2F"/>
+<rect x="49" y="145" width="33" height="11" fill="#FF7A2F"/>
+<rect x="82" y="145" width="22" height="11" fill="#1A100C"/>
+<rect x="104" y="145" width="33" height="11" fill="#FF7A2F"/>
+<rect x="137" y="145" width="22" height="11" fill="#1A100C"/>
+<rect x="159" y="145" width="33" height="11" fill="#FF7A2F"/>
+<rect x="49" y="156" width="11" height="11" fill="#FF7A2F"/>
+<rect x="60" y="156" width="22" height="11" fill="#FF9C8A"/>
+<rect x="82" y="156" width="22" height="11" fill="#FF7A2F"/>
+<rect x="104" y="156" width="11" height="11" fill="#1A100C"/>
+<rect x="115" y="156" width="11" height="11" fill="#FF7A2F"/>
+<rect x="126" y="156" width="11" height="11" fill="#1A100C"/>
+<rect x="137" y="156" width="22" height="11" fill="#FF7A2F"/>
+<rect x="159" y="156" width="22" height="11" fill="#FF9C8A"/>
+<rect x="181" y="156" width="11" height="11" fill="#FF7A2F"/>
+<rect x="49" y="167" width="66" height="11" fill="#FF4E2E"/>
+<rect x="115" y="167" width="11" height="11" fill="#1A100C"/>
+<rect x="126" y="167" width="66" height="11" fill="#FF4E2E"/>
+<rect x="60" y="178" width="121" height="11" fill="#FF4E2E"/>
+<rect x="71" y="189" width="99" height="11" fill="#FF4E2E"/>
+<rect x="82" y="200" width="22" height="11" fill="#FF4E2E"/>
+<rect x="137" y="200" width="22" height="11" fill="#FF4E2E"/></g></g>
+<rect x="200" y="48" width="92" height="11" rx="5.5" fill="#FF7A2F"/><rect x="304" y="48" width="120" height="11" rx="5.5" fill="#FFC75A"/><rect x="228" y="75" width="150" height="11" rx="5.5" fill="#E5CDB9"/><rect x="390" y="75" width="70" height="11" rx="5.5" fill="#FF9C8A"/><rect x="228" y="102" width="84" height="11" rx="5.5" fill="#FF9A3C"/><rect x="324" y="102" width="110" height="11" rx="5.5" fill="#E5CDB9"/><rect x="200" y="129" width="40" height="11" rx="5.5" fill="#FF7A2F"/>
+<g font-family="'Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,Inter,Roboto,Helvetica,Arial,sans-serif"><text x="39" y="225" font-size="46" font-weight="700" letter-spacing="-1" fill="#24140C">Brasa Code</text><text font-size="28" fill="#6B5548"><tspan x="40" y="276">El editor que ejecuta tu código</tspan><tspan x="40" y="314">con un botón</tspan></text></g>
+</svg>
